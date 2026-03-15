@@ -1,0 +1,37 @@
+- 2026-03-15 10:00 · CREATED · studio/spec.md from user specification
+- 2026-03-15 10:00 · APPROVED · Phase 01 (Prompt & PRD)
+- 2026-03-15 10:00 · STARTED · Phase 02 (Design Review)
+- 2026-03-15 11:14:47 · Write · app/studio/task_plan.md
+- 2026-03-15 11:14:55 · Write · app/studio/project-context.md
+- 2026-03-15 11:15:04 · Write · app/studio/task_plan.md
+- 2026-03-15 11:16:33 · Edit · app/app/vite.config.ts
+- 2026-03-15 11:16:58 · Write · app/app/src/index.css
+- 2026-03-15 11:17:14 · Write · app/app/src/lib/db/schema.ts
+- 2026-03-15 11:17:20 · Write · app/app/src/lib/db/index.ts
+- 2026-03-15 11:17:52 · Write · app/app/src/lib/db/seed.ts
+- 2026-03-15 11:18:14 · Write · app/app/src/locales/de.json
+- 2026-03-15 11:18:31 · Write · app/app/src/locales/en.json
+- 2026-03-15 11:18:40 · Write · app/app/src/context/I18nContext.tsx
+- 2026-03-15 11:19:19 · Write · app/app/src/context/WorkoutContext.tsx
+- 2026-03-15 11:19:34 · Write · app/app/src/components/layout/BottomNav.tsx
+- 2026-03-15 11:19:43 · Write · app/app/src/components/layout/ActiveWorkoutBar.tsx
+- 2026-03-15 11:19:47 · Write · app/app/src/components/layout/AppShell.tsx
+- 2026-03-15 11:20:02 · Write · app/app/src/components/common/NumPad.tsx
+- 2026-03-15 11:20:11 · Write · app/app/src/components/workout/RPESelector.tsx
+- 2026-03-15 11:20:17 · Write · app/app/src/workers/timer.worker.ts
+- 2026-03-15 11:20:45 · Write · app/app/src/components/workout/RestTimer.tsx
+- 2026-03-15 11:21:05 · Write · app/app/src/components/workout/SetLogger.tsx
+- 2026-03-15 11:21:37 · Write · app/app/src/pages/Dashboard.tsx
+- 2026-03-15 11:22:17 · Write · app/app/src/pages/Workout.tsx
+- 2026-03-15 11:22:47 · Write · app/app/src/pages/Exercises.tsx
+- 2026-03-15 11:23:12 · Write · app/app/src/pages/History.tsx
+- 2026-03-15 11:23:52 · Write · app/app/src/pages/Plans.tsx
+- 2026-03-15 11:24:35 · Write · app/app/src/pages/Progress.tsx
+- 2026-03-15 11:25:26 · Write · app/app/src/pages/Timer.tsx
+- 2026-03-15 11:26:02 · Write · app/app/src/pages/Settings.tsx
+- 2026-03-15 11:26:08 · Write · app/app/src/App.tsx
+- 2026-03-15 11:26:12 · Write · app/app/src/main.tsx
+- 2026-03-15 11:26:18 · Edit · app/app/tsconfig.app.json
+- 2026-03-15 11:26:31 · Edit · app/app/src/context/WorkoutContext.tsx
+- 2026-03-15 11:26:38 · Edit · app/app/src/pages/Progress.tsx
+- 2026-03-15 11:26:41 · Edit · app/app/src/pages/Settings.tsx
